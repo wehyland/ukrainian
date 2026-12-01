@@ -10,7 +10,7 @@ Materials for improving Ukrainian language skills through an adaptive intermedia
 
 ## Repository guide
 - [AGENTS.md](AGENTS.md) — tutor instructions
-- [curriculum.md](curriculum.md) — proposed sequence
+- [curriculum.md](curriculum.md) — complete 19-lesson course with direct links
 - [progress.md](progress.md) — assessed performance
 - [grammar/](grammar/) — one directory per lesson, containing lesson, exercises and answer key
 - [vocabulary/](vocabulary/) — canonical vocabulary for eventual Anki export
