@@ -1,6 +1,6 @@
 # Ukrainian grammar curriculum
 
-Adaptive B1–C1 refinement, not a standardized proficiency test. Each lesson has a separate explanation and exercise file.
+Adaptive B1–C1 refinement, not a standardized proficiency test. Each lesson has its own numbered topic directory with lesson.md (English explanations, translated Ukrainian examples, nuance and common mistakes), exercises.md (fill-in-the-blank, translation and open-ended writing), and answer_key.md (solutions and model responses).
 
 ## B1–B2: accuracy and consolidation
 1. Nominative and accusative: roles, animacy, agreement and time expressions
